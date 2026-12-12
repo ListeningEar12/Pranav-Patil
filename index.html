@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pranav Patil – Someone to Listen, in Pune</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Book a calm, judgement-free listening session with Pranav Patil in Pune. ₹399 per hour.">
+<style>
+:root{--bg:#eef3f2;--card:#fff;--ink:#14292b;--mute:#587073;--accent:#1f6f6b;--accent-ink:#fff;--lamp:#c98a14;--soft:#dcebe9;--line:#cfdcda;--warn:#b3402a}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1f21;--card:#172a2c;--ink:#e8f1ef;--mute:#9db7b4;--accent:#5cc2bb;--accent-ink:#0b1b1c;--lamp:#f0b44c;--soft:#1d3436;--line:#2a4446;--warn:#f0907a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+.wrap{max-width:700px;margin:0 auto;padding:20px 16px 56px}
+h1,h2,h3{line-height:1.2;margin:0 0 .4em}
+h1{font-size:2.1rem}h2{font-size:1.35rem}h3{font-size:1.05rem}
+p{margin:.3em 0 .8em}
+.ui,button,input,select,textarea,label{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--soft);border-radius:22px;padding:24px}
+.photo{width:112px;height:112px;border-radius:50%;background:var(--card) center/cover no-repeat;border:3px solid var(--card);display:flex;align-items:center;justify-content:center;font-size:2.4rem;flex:none}
+.hero .t{flex:1;min-width:210px}
+.tag{display:inline-block;background:var(--card);border-radius:99px;padding:3px 12px;font-size:.85rem;margin:2px 4px 2px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:18px}
+.price{font-size:1.7rem;color:var(--lamp);font-weight:700}
+.mute{color:var(--mute);font-size:.9rem}
+label{display:block;font-size:.9rem;margin:12px 0 4px;color:var(--mute)}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:1rem}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1;min-width:130px}
+.rules{background:var(--soft);border-radius:12px;padding:14px 16px;margin-top:16px;font-size:.92rem}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:12px 0;font-size:.92rem;color:var(--ink)}
+.chk input{width:auto;margin-top:5px}
+button.go{background:var(--accent);color:var(--accent-ink);border:0;border-radius:12px;padding:14px 20px;font-size:1.05rem;width:100%;cursor:pointer}
+.err{color:var(--warn);font-size:.92rem;margin:8px 0}
+.done{background:var(--soft);border-radius:14px;padding:18px;margin-top:16px}
+.note{font-size:.85rem;color:var(--mute);margin-top:24px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="photo" id="photo">🌿</div>
+    <div class="t">
+      <h1 id="name">Pranav Patil</h1>
+      <p>You don’t have to be strong here. Come as you are, I’m here to listen.</p>
+      <span class="tag ui">📍 Pune only</span><span class="tag ui">🕐 1, 2 or 3 hours</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Sometimes you just need to be heard</h2>
+    <p>If your heart feels heavy, you don’t have to carry it alone. Sit with me for an hour or a few, and say whatever you need to say, even the messy parts. I won’t judge you, rush you or tell you how to feel. Whatever you share stays between us.</p>
+    <p>You matter, and I’m here for you.</p>
+    <p><span class="price">₹399</span> <span class="mute ui">per hour · stay as long as you need</span></p>
+    <p class="mute ui" id="avail"></p>
+  </div>
+
+  <div class="card">
+    <h2>Book a session</h2>
+    <p class="mute ui">Fill this in and your booking opens in WhatsApp, ready to send to me. I’ll reply to confirm.</p>
+    <form id="f" onsubmit="return false">
+      <label for="n">Your name</label><input id="n" autocomplete="name">
+      <div class="row">
+        <div><label for="d">Date</label><input type="date" id="d"></div>
+        <div><label for="t">Start time</label><select id="t"></select></div>
+        <div><label for="h">How long</label>
+          <select id="h"><option value="1">1 hour · ₹399</option><option value="2">2 hours · ₹798</option><option value="3">3 hours · ₹1,197</option></select></div>
+      </div>
+      <label for="a">Full address in Pune where we’ll meet (you choose the place)</label>
+      <textarea id="a" rows="2"></textarea>
+      <label for="o">Anything you’d like me to know (optional)</label>
+      <textarea id="o" rows="2"></textarea>
+
+      <div class="rules ui">
+        <b>Please read before booking</b><br>
+        • This is a listening-only service. No touching or physical contact of any kind.<br>
+        • The place is decided by you, within Pune.<br>
+        • I will not pay any bills or expenses (food, entry fees, etc.).<br>
+        • For safety, I need a photo of your ID. You’ll send it to me on WhatsApp after your booking message. You may cover your ID number; your name and photo are enough. It is used only to confirm who I’m meeting and is not shared.<br>
+        • I can cancel any booking at any time, for safety or other reasons.
+      </div>
+      <label class="chk"><input type="checkbox" id="c"> <span>I am in Pune, I accept these rules, and I understand this is a listening service, not therapy or medical advice.</span></label>
+      <p class="err ui" id="e" hidden></p>
+      <button class="go" id="go">Send booking on WhatsApp</button>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <h3>Almost done 🌿</h3>
+      <p>WhatsApp should have opened with your booking. Please press send there, then send me a photo of your ID in the same chat. I’ll confirm your time soon. Thank you for trusting me.</p>
+      <div style="display:flex;gap:14px;align-items:center">
+        <div class="photo" id="photo2" style="width:72px;height:72px;font-size:1.6rem">🌿</div>
+        <div class="ui" id="who"></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="note ui">This is a friendly listening service and not a substitute for professional help. If you are in crisis or thinking of harming yourself, please call Tele-MANAS at 14416 (free, 24×7) or your local emergency number.</p>
+</div>
+
+<script>
+/* ===== EDIT THESE ===== */
+var CFG = {
+  NAME: "Pranav Patil",
+  AGE: "",                         // e.g. "18" (leave "" to hide)
+  PHONE: "",                       // WhatsApp number, e.g. "9876543210"
+  EMAIL: "pranav12052008@gmail.com",
+  PHOTO: "photo.jpg",              // upload your photo with this name next to index.html
+  START_HOUR: 17,                  // earliest start (24-hour clock): 17 = 5 PM
+  END_HOUR: 21,                    // latest session end: 21 = 9 PM
+  BLOCKED: []                      // dates you are NOT available, e.g. ["2026-12-25","2026-12-31"]
+};
+/* ====================== */
+
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function pad(n){return (n<10?"0":"")+n}
+  function hr(h){var s=h>=12?"PM":"AM";return (h%12||12)+":00 "+s}
+  var digits=CFG.PHONE.replace(/\D/g,"");
+  if(digits.length===10)digits="91"+digits;
+
+  $("name").textContent=CFG.NAME;
+  $("avail").textContent="Usually available daily, "+hr(CFG.START_HOUR)+" to "+hr(CFG.END_HOUR)+".";
+  [$("photo"),$("photo2")].forEach(function(el){
+    var img=new Image();
+    img.onload=function(){el.textContent="";el.style.backgroundImage='url("'+CFG.PHOTO+'")'};
+    img.src=CFG.PHOTO;
+  });
+
+  var t=$("t");
+  for(var h=CFG.START_HOUR;h<CFG.END_HOUR;h++){var o=document.createElement("option");o.value=pad(h)+":00";o.textContent=hr(h);t.appendChild(o)}
+  var now=new Date();
+  var today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+  $("d").min=today;
+
+  function showErr(m){var e=$("e");e.textContent=m;e.hidden=false}
+
+  $("go").onclick=function(){
+    $("e").hidden=true;
+    var n=$("n").value.trim(),d=$("d").value,tm=$("t").value,hs=+$("h").value,a=$("a").value.trim();
+    if(!n){return showErr("Please enter your name.")}
+    if(!d){return showErr("Please choose a date.")}
+    if(d<today){return showErr("Please choose a date that is today or later.")}
+    if(CFG.BLOCKED.indexOf(d)>-1){return showErr("I’m not available on that date. Please choose another day.")}
+    var startH=+tm.slice(0,2);
+    if(startH+hs>CFG.END_HOUR){return showErr("That start time is too late for "+hs+" hours. Please start earlier or choose fewer hours.")}
+    if(a.length<10){return showErr("Please add the full address in Pune where you’d like to meet.")}
+    if(!$("c").checked){return showErr("Please tick the box to confirm you are in Pune and accept the rules.")}
+
+    var dt=new Date(d+"T00:00").toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+    var end=hr(startH+hs);
+    var msg="Hi Pranav, I’d like to book a listening session.\n"+
+      "Name: "+n+"\nDate: "+dt+"\nTime: "+hr(startH)+" to "+end+" ("+hs+" hour"+(hs>1?"s":"")+", ₹"+(399*hs)+")\n"+
+      "Place in Pune: "+a+($("o").value.trim()?"\nNote: "+$("o").value.trim():"")+
+      "\nI accept the rules and will send my ID photo here.";
+    var url=digits.length>=11
+      ?"https://wa.me/"+digits+"?text="+encodeURIComponent(msg)
+      :"mailto:"+CFG.EMAIL+"?subject="+encodeURIComponent("Listening session booking")+"&body="+encodeURIComponent(msg);
+    window.open(url,"_blank");
+
+    var w=$("who");w.textContent="";
+    var b=document.createElement("b");b.textContent=CFG.NAME+(CFG.AGE?", "+CFG.AGE+" years":"");w.appendChild(b);
+    var c=document.createElement("div");
+    c.textContent=(digits?"📞 "+CFG.PHONE+"   ":"")+"✉ "+CFG.EMAIL;w.appendChild(c);
+    $("f").hidden=true;$("done").hidden=false;
+    $("done").scrollIntoView({behavior:"smooth",block:"center"});
+  };
+})();
+</script>
+</body>
+</html>
